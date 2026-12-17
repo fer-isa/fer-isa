@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1D3A,50:1A365D,100:2A4365&height=220&section=header&text=Fernanda%20Isabelli&fontSize=64&fontColor=FFFFFF&fontAlignY=35&desc=Tecnologia%20%7C%20Ciberseguran%C3%A7a&descAlignY=55&descSize=20&descColor=58A6FF&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B2E,50:4A2C4A,100:6B4263&height=220&section=header&text=Fernanda%20Isabelli&fontSize=64&fontColor=FFFFFF&fontAlignY=35&desc=Operações%20de%20TI%20%7C%20NOC%20%7C%20Cibersegurança&descAlignY=55&descSize=20&descColor=E8B4A0&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=45&lines=Assistente+de+Projetos;Em+transi%C3%A7%C3%A3o+para+Ciberseguran%C3%A7a;Foco+em+SOC%2C+Processos+e+Documenta%C3%A7%C3%A3o." alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=D8B4E2&center=true&vCenter=true&width=750&height=45&lines=Cisco+Certified+Support+Technician+(CCST)+Cybersecurity;Opera%C3%A7%C3%B5es+de+TI+%7C+NOC+%7C+Monitoramento+e+Redes;Assistente+de+Projetos+em+transi%C3%A7%C3%A3o+para+Ciberseguran%C3%A7a." alt="Typing animation" />
 
 <br>
 
 <a href="https://www.linkedin.com/in/fernanda-isabelli/">
-<img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/LINKEDIN-2D1B2E?style=for-the-badge&logo=linkedin&logoColor=E8B4A0" />
 </a>
 &nbsp;
 <a href="mailto:fernandaisa111@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/EMAIL-2D1B2E?style=for-the-badge&logo=gmail&logoColor=E8B4A0" />
 </a>
 &nbsp;
 <a href="https://github.com/fer-isa/Minhas-Notas">
-<img src="https://img.shields.io/badge/MINHAS%20NOTAS-161B22?style=for-the-badge&logo=github&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/MINHAS%20NOTAS-2D1B2E?style=for-the-badge&logo=github&logoColor=E8B4A0" />
 </a>
 
 </div>
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-### ✦ Assistente de Projetos → Cibersegurança
+### ✦ Assistente de Projetos → Operações de TI, NOC & Cibersegurança
 
 </div>
 
@@ -32,11 +32,11 @@
 
 ## Sobre mim
 
-Sou uma profissional com experiência consolidada como **Assistente de Projetos**, onde desenvolvi fortes habilidades em organização, mapeamento de processos, liderança de entregas e documentação. Atualmente, estou direcionando toda essa bagagem analítica para a área de **Cibersegurança**.
+Sou formada em **Análise e Desenvolvimento de Sistemas (ADS)** e certificada **CCST Cybersecurity (Cisco)**, com experiência prévia como **Assistente de Projetos**, onde desenvolvi fortes habilidades em organização operacional, validação de evidências, cumprimento de **SLAs** e documentação clara.
 
-Meu objetivo é atuar em um **SOC** (Security Operations Center), unindo minha facilidade com processos e visão sistêmica para apoiar a triagem de incidentes, o monitoramento e a estruturação de relatórios claros e precisos.
+Atualmente, estou direcionando essa base analítica para **Operações de TI, Monitoramento (NOC Nível 1), Cibersegurança e GRC**, unindo raciocínio investigativo com processos bem estruturados.
 
-Aqui você encontrará meus estudos, laboratórios de redes e registros de aprendizado, documentados de forma contínua enquanto construo minha base técnica.
+Aqui você encontrará meus estudos, laboratórios de redes e registros de aprendizado, documentados de forma contínua.
 
 ---
 
@@ -50,29 +50,29 @@ Aqui você encontrará meus estudos, laboratórios de redes e registros de apren
 
 ### 📋
 
-**Projetos**
+**Processos & SLA**
 
-Experiência em organização e processos
-
-</td>
-
-<td align="center" width="25%">
-
-### 💡
-
-**Lógica**
-
-Liderança técnica e resolução de problemas
+Experiência em organização, evidências e conformidade
 
 </td>
 
 <td align="center" width="25%">
 
-### ↗
+### 🌐
 
-**Transição**
+**Redes**
 
-Foco analítico direcionado à Segurança
+Base em TCP/IP, DNS e diagnóstico (`ping`, `tracert`, `nslookup`)
+
+</td>
+
+<td align="center" width="25%">
+
+### 🔍
+
+**Investigação**
+
+Laboratórios com Packet Tracer, Wireshark e VirtualBox
 
 </td>
 
@@ -80,9 +80,9 @@ Foco analítico direcionado à Segurança
 
 ### 🛡️
 
-**Cibersegurança**
+**Certificação**
 
-Estudos de redes e monitoramento
+Cisco CCST Cybersecurity & trilha NetAcad
 
 </td>
 </tr>
@@ -100,17 +100,17 @@ Estudos de redes e monitoramento
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Redes & Infraestrutura
+### 🌐 Redes & Monitoramento (NOC)
 
-Estudos voltados aos fundamentos de redes, tráfego de dados e comunicação entre dispositivos (Cisco).
+Estudos voltados aos fundamentos de redes, conectividade, diagnóstico de falhas e rotinas de monitoramento.
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🛡️ Operações de Segurança (SOC)
+### 🛡️ Cibersegurança & GRC
 
-Construção gradual da base necessária para atuar na triagem e investigação de incidentes.
+Construção da base em defesa de redes, gestão de ameaças, conformidade (*compliance*) e documentação de evidências.
 
 </td>
 </tr>
@@ -120,7 +120,7 @@ Construção gradual da base necessária para atuar na triagem e investigação 
 
 ### 🧪 Laboratórios Práticos
 
-Práticas em ambientes simulados como Packet Tracer e análises utilizando Wireshark.
+Práticas em ambientes simulados com **Cisco Packet Tracer**, análise de pacotes no **Wireshark** e VMs no **VirtualBox**.
 
 </td>
 
@@ -128,7 +128,7 @@ Práticas em ambientes simulados como Packet Tracer e análises utilizando Wires
 
 ### 📖 Documentação Técnica
 
-Registro estruturado dos conteúdos estudados, aplicando minha vivência com organização.
+Registro estruturado dos conteúdos estudados, aplicando minha vivência com padronização e clareza.
 
 </td>
 </tr>
@@ -146,12 +146,12 @@ Registro estruturado dos conteúdos estudados, aplicando minha vivência com org
 
 Meu espaço central de estudos e laboratórios práticos.
 
-O repositório reúne anotações estruturadas, topologias de rede (Cisco), análises de pacotes (Wireshark) e conteúdos desenvolvidos durante minha capacitação em Cibersegurança e operações de SOC.
+O repositório reúne anotações estruturadas, topologias de rede (Cisco), análises de pacotes (Wireshark) e conteúdos desenvolvidos durante minha capacitação em Redes, NOC e Cibersegurança.
 
 <br>
 
 <a href="https://github.com/fer-isa/Minhas-Notas">
-  <img src="https://img.shields.io/badge/Explorar_Reposit%C3%B3rio-58A6FF?style=for-the-badge&logo=github&logoColor=0B1D3A" alt="Explorar Minhas-Notas" />
+  <img src="https://img.shields.io/badge/Explorar_Reposit%C3%B3rio-E8B4A0?style=for-the-badge&logo=github&logoColor=2D1B2E" alt="Explorar Minhas-Notas" />
 </a>
 
 </div>
@@ -181,9 +181,9 @@ Configuração inicial de redes, roteadores e switches em ambiente simulado.
 
 ### Análise de Tráfego
 
-Estudos iniciais sobre captura de pacotes e funcionamento de protocolos.
+Estudos sobre captura de pacotes e funcionamento de protocolos.
 
-**Wireshark | Redes**
+**Wireshark | TCP/IP | DNS**
 
 [Ver anotações →](https://github.com/fer-isa/Minhas-Notas)
 
@@ -197,7 +197,7 @@ Estudos iniciais sobre captura de pacotes e funcionamento de protocolos.
 
 ### Organização de Estudos
 
-Estruturação e registro contínuo da minha jornada de aprendizado em cibersegurança.
+Estruturação e registro contínuo da minha jornada de aprendizado.
 
 **Gestão do Conhecimento | Markdown**
 
@@ -207,11 +207,11 @@ Estruturação e registro contínuo da minha jornada de aprendizado em cibersegu
 
 <td width="50%" valign="top">
 
-### Liderança em Projetos Tech
+### Coordenação em Projeto Tech
 
-Experiência guiando a equipe até a entrega do projeto final InnovaOwl.
+Organização e acompanhamento da equipe na entrega do projeto acadêmico InnovaOwl.
 
-**Transforme-se | C#**
+**Kanban | Documentação**
 
 [Ver projeto →](https://github.com/fer-isa/Projeto-InnovaOwl)
 
@@ -224,20 +224,24 @@ Experiência guiando a equipe até a entrega do projeto final InnovaOwl.
 
 ---
 
-## 🎓 Formação & estudos
+## 🎓 Certificações, Formação & Estudos
 
 <div align="center">
 
-| Formação / Curso                                | Instituição                  |
-| :---------------------------------------------- | :--------------------------- |
-| **Cibersegurança (Trilhas & Soft Skills)**      | JA Américas · Mulher Digital |
-| **Suporte em TI**                               | Google · Coursera            |
-| **Gestão de Projetos em TI**                    | QualificaSP                  |
-| **Programadora de Sistemas**                    | Senac SP · Transforme-se     |
-| **Começando com o Cisco Packet Tracer**         | Cisco Networking Academy     |
-| **Dispositivos de Rede e Configuração Inicial** | Cisco Networking Academy     |
-| **Conceitos Básicos de Rede**                   | Cisco Networking Academy     |
-| **Introdução à Cibersegurança**                 | Cisco Networking Academy     |
+| Certificação / Formação | Instituição |
+| :-- | :-- |
+| **Cisco Certified Support Technician Cybersecurity (CCST)** | Cisco (2026–2031) |
+| **Análise e Desenvolvimento de Sistemas (ADS)** | Descomplica Faculdade Digital |
+| **Cyber Threat Management** | Cisco Networking Academy |
+| **Network Defense** | Cisco Networking Academy |
+| **Endpoint Security** | Cisco Networking Academy |
+| **Networking Devices and Initial Configuration** | Cisco Networking Academy |
+| **Networking Basics** | Cisco Networking Academy |
+| **Introduction to Cybersecurity** | Cisco Networking Academy |
+| **Cibersegurança & Soft Skills (Mulher Digital)** | JA Américas · Kyndryl · Cisco |
+| **Google IT Support Professional Certificate** *(em andamento)* | Google · Coursera / CIEE |
+| **Inglês Técnico para TI** *(em andamento)* | DIO |
+| **Gestão de Projetos em TI** | Qualifica SP |
 
 </div>
 
@@ -261,4 +265,4 @@ Experiência guiando a equipe até a entrega do projeto final InnovaOwl.
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A4365,50:1A365D,100:0B1D3A&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4263,50:4A2C4A,100:2D1B2E&height=100&section=footer" width="100%" />
